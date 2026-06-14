@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "233090567083",
+    "project_id": "familytreehub2025",
+    "storage_bucket": "familytreehub2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233090567083:android:8cc7be063b7cb61d8660ee",
+        "android_client_info": {
+          "package_name": "com.familytreehub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa70tpHx2jbJ90Zv2W3803_NwOkQkBHQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
